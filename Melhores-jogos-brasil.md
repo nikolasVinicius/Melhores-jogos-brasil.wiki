@@ -25,8 +25,8 @@ para jogar junto ou recomenda.
 - Vou fazer uma moeda que o jogador ira ganhar cada vez que o jogo que ele votar ganhar a votação
 (por enquanto apenas compras dentro do site, porem pretendo por jogos ou  sorteios no site.)
 
-- Também darei atenção para a criação de uma cumunidade, já que é o intuito. como chat grupos guildas e etc
+- Também darei atenção para a criação de uma comunidade, já que é o intuito. como chat grupos guildas e etc
 
-## bom  Este é apenas um início para o projeto, pretendo por muito mais funcionalidades. 
+## bom  Este é apenas um início para o projeto, pretendo adicionar muito mais funcionalidades. 
 sou um estudante a ainda estou aprendendo, esse é apenas um dos meus projetos
 
