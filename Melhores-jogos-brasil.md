@@ -1,4 +1,4 @@
-Welcome to the Melhores-jogos-brasil wiki!
+Bem-Vindo ao wik de Melhores-jogos-brasil!!
 
 
 
