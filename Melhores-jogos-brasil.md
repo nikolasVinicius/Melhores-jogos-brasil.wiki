@@ -28,5 +28,5 @@ para jogar junto ou recomenda.
 - Também darei atenção para a criação de uma cumunidade, já que é o intuito. como chat grupos guildas e etc
 
 ## bom  Este é apenas um início para o projeto, pretendo por muito mais funcionalidades. 
-sou um estudante fazendo com fins de aprendizado 
+sou um estudante a ainda estou aprendendo, esse é apenas um dos meus projetos
 
